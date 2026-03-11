@@ -74,3 +74,7 @@ STX/SOH | 包号 | 包号反码 | 数据(1024或128字节) | CRC16高 | CRC16低
 ### 传输流程
 
 ![1773216876767](image/README/1773216876767.png)
+
+## 实机验证
+
+验证使用的bootloader程序，基于stm32f103rct6，使用eide开发，armcc5编译。项目地址:  [stm32 bootloader](https://github.com/StoneBeast/stm32_bootloader_ymodem)
